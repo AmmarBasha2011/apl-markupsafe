@@ -1,0 +1,20 @@
+{
+  "name": "markupsafe",
+  "package": "markupsafe",
+  "version": "1.0.0",
+  "title": "مكتبة markupsafe — نصوص HTML الآمنة للغة APL",
+  "description": "نصوص HTML الآمنة. كلمات عربية للغة APL تلف حزمة markupsafe.",
+  "entry": "markupsafe_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "markupsafe"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "markupsafe"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-markupsafe"
+}
